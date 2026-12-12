@@ -5,14 +5,16 @@ tags:
 - tag2
 ---
 <center>
-<font size= "6">Joseph Zimmerman Datasheet</font><br>
-as part of<br>
-<font size= "8"> Haptic Gripper</font><br>
+<font size= "8">Joseph Zimmerman Datasheet</font><br>
+<font size= "6">as part of<br>
+<font size= "8"> The Haptic Gripper Project</font><br>
 for<br>
-<font size= "5"> Team 104 </font><br>
+<font size= "6"> Team 104 </font><br>
 
 October, 30, 2026
 </center>
+
+![schematic](image0.jpeg){style width:"350" height:"300;"}
 
 ## Introduction
 
@@ -26,7 +28,7 @@ This project will generate a haptic gripper to be mounted on a robotic system. T
 
 ### My Contribution
 
-* My board runs the IR proximity sensor using an IR Emitteer and an IR Receiver.
+* My board runs the IR proximity sensor using an IR Emitter and an IR Receiver.
 * A general diagram of the board can be found on the [block diagram](https://thespiff.github.io/jmzimme7_RAS304_F26/01-Block-Diagram/Block-Diagram/) page.
 * Link to the complete schematic can be found [here](https://thespiff.github.io/jmzimme7_RAS304_F26/04-Schematic/schematic/).
 * Component Selection and the resons for each choice are [here](https://thespiff.github.io/jmzimme7_RAS304_F26/02-Component-Selection/Component-Selection/).
