@@ -11,7 +11,7 @@ This Board needs to power the IR Emitter and Receiver, and while the majority of
 
 ## Conclusions
 
-From the prepared Power Budget, the single 5V voltage regulator fed from external power will be adequate to supply the voltage and current the board.
+From the prepared Power Budget, the single 5V voltage regulator fed from external power will be adequate to supply voltage and current for the board. The components' combined power draw is within the limits of the regulator, and the components run off the PIC require relatively little current.
 
 ## Resouces
 
