@@ -383,6 +383,50 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../08-Hardware_V2.0/Hardware-V2.0/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  08 Hardware V2.0
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../09-Resources/Resources/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  09 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -975,6 +1019,116 @@
     
       
         
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../08-Hardware_V2.0/Hardware-V2.0/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    08 Hardware V2.0
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../09-Resources/Resources/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    09 Resources
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -1152,7 +1306,8 @@
   <h1>Individal Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
-<p>This Block Diagram serves as an intial visualization of the final requirements of the circuit. The circuit runs on one main 5V power source, which the major components tie into as needed. The IR Emitter runs off the board's integrated PWM, and the IR Receiver feeds into an Analog to Digital Converter. The board connects to the main control hub through an eight-wire ribbon cable.</p>
+<p>This Block Diagram serves as an intial visualization of the final requirements of the circuit. The circuit runs on one main 5V Voltage Regulator, which the major components tie into when needed. The IR Emitter runs off the board's integrated PWM, and the IR Receiver feeds into a GPIO Input Port Through an Op-Amp. The board connects to the main control hub through an eight-wire ribbon cable, feeding UART Output and accepting UART Input and an E-Stop signal through a GPIO.</p>
+<p>The IR Emitter and Receiver systems function as a proximity sensor to detect objects in the claw and detect when they are no longer present. The UART and E-Stop facilitate communication and coordination with the other boards.</p>
 <h2 id="block-diagram">Block Diagram</h2>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Joseph_Zimmerman_Board_Review.png" data-desc-position="bottom"><img alt="Individual Block diagram " src="../Joseph_Zimmerman_Board_Review.png"></a></p>
 
